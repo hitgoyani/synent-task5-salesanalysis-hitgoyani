@@ -37,13 +37,41 @@ We're using Python with standard data science libraries:
 9. Look at regional performance
 10. Put it all together and export the cleaned data
 
-## What We Found
+## Key Findings
 
-- Technology is the category that brings in the most sales and profit
-- The Canon imageCLASS 2200 copier is the top performer
-- Sales spike at certain times during the year
-- Different regions perform pretty differently
-- The main things driving profit are the product category and which region it's in
+### Monthly Revenue Trends
+
+Revenue showed clear seasonal patterns with significant spikes toward the end of each year, indicating strong Q4 performance likely driven by holiday shopping.
+
+![Monthly Revenue](images/monthly_revenue.png)
+
+### Category-Wise Sales & Profit
+
+Technology is the category that brings in the most sales and profit, followed by Office Supplies and Furniture.
+
+![Category Sales](images/category_sales.png)
+
+![Category Profit](images/category_profit.png)
+
+### Top Selling Products
+
+The Canon imageCLASS 2200 Advanced Copier is the top performer by sales revenue, followed by several other high-value technology and office equipment products.
+
+![Top Products](images/top_products.png)
+
+### Most Profitable Products
+
+Profitability analysis reveals which products deliver the highest margins, with technology products consistently leading.
+
+![Top Profit Products](images/top_profit_products.png)
+
+### Regional Performance
+
+Sales and profit vary significantly across regions. The analysis highlights which regions are performing well and which have room for improvement.
+
+![Regional Sales](images/regional_sales.png)
+
+![Regional Profit](images/regional_profit.png)
 
 ## What's Included
 
@@ -54,6 +82,7 @@ We're using Python with standard data science libraries:
 - Analysis by region
 - 7+ charts showing the results
 - A cleaned version of the dataset
+- Business insights report (PDF)
 
 ## Project Files
 
@@ -62,6 +91,7 @@ The folder has:
 - `data/Sample - Superstore.csv` - the original data
 - `data/cleaned_superstore.csv` - cleaned data after processing
 - `images/` - all the charts we made
+- `Task5_Report.pdf` - business insights report
 - `requirements.txt` - what packages you need
 
 ## How to Use This
